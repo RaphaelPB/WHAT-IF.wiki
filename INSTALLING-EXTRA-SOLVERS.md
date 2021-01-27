@@ -63,12 +63,9 @@ Using a warm start, speeds up considerably if resolve the same (or similar?) pro
 
 ### TEST OF IPOPT OPTIONS IN PARALLEL
 solver = SolverFactory('ipopt') #Probably also need to indicate the path to executable
-Command	
-linear_solver='mumps'	'ma27', 'ma97' … choose linear solver
-mu_strategy='adaptive'	Seems to make all solver go significantly faster (x2 to x3):
-bound_relax_factor=10**-12
-	In MPC seems to help to the constraint violation problem for all solvers.
+*Commands	
+`linear_solver='mumps'`	'ma27', 'ma97' … choose linear solver  
+`mu_strategy='adaptive'	`Seems to make all solver go significantly faster (x2 to x3)  
+`bound_relax_factor=10**-12` In MPC seems to help to the constraint violation problem for all solvers.  
 for mumps solver can be set to 0, for other solvers seems to considerably slow down + crashes
-linear_system_scaling=
-'mc19' (which is supposed to be default, but does not seem to be) provides slight speed increase but crashes in MPC – few tests – this could be verified
-	
+`linear_system_scaling='mc19'` (which is supposed to be default, but does not seem to be) provides slight speed increase but crashes in MPC – few tests – this could be verified
