@@ -10,7 +10,7 @@ the wiki contains information on how to get started with WHAT-IF
 * **WHATIF_py37.yml** is the conda environment with all the useful packages to run WHAT-IF 
 
 # Publications
-[WHAT-IF: an open-source decision support tool for water infrastructure investment planning within the water–energy–food–climate nexus](https://doi.org/10.5194/hess-23-4129-2019)
+[Payet-Burin, R., Kromann, M., Pereira-Cardenal, S., Marc Strzepek, K. and Bauer-Gottwein, P.: WHAT-IF: An open-source decision support tool for water infrastructure investment planning within the water-energy-food-climate nexus, Hydrol. Earth Syst. Sci., 23(10), 4129–4152, doi:10.5194/hess-23-4129-2019, 2019.](https://doi.org/10.5194/hess-23-4129-2019)
 
 
 # Study cases
