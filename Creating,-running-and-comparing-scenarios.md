@@ -1,4 +1,4 @@
-
+`last updated: 27 February 2020 by Raphael (rapp@env.dtu.dk)`  
 Most likely you want to compare different scenarios to evaluate different policies, the impact of infrastructure development or different climate change scenarios.
 Here is how to create different scenarios, and rapidly compare them:
 
