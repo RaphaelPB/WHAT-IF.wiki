@@ -1,4 +1,4 @@
-
+`last updated: 27 February 2020 by Raphael (rapp@env.dtu.dk)`  
 While python comes with some default solvers, for better performances it is recommended to install some other solvers:
 # CPLEX
 Cplex is the most powerful linear solver, gains of times against GLPK are from a factor 10 to 100 (1000?) for larger problems.
