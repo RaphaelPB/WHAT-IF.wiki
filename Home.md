@@ -9,7 +9,8 @@ the wiki contains information on how to get started with WHAT-IF
 * **Data_Organization.docx** summarizes the organization of the data for the WHAT-IF model and the HESS publication
 
 # Publications
-[Payet-Burin, R., Kromann, M., Pereira-Cardenal, S., Marc Strzepek, K. and Bauer-Gottwein, P.: WHAT-IF: An open-source decision support tool for water infrastructure investment planning within the water-energy-food-climate nexus, Hydrol. Earth Syst. Sci., 23(10), 4129–4152, doi:10.5194/hess-23-4129-2019, 2019.](https://doi.org/10.5194/hess-23-4129-2019)
+[Payet-Burin, R., Kromann, M., Pereira-Cardenal, S., Marc Strzepek, K. and Bauer-Gottwein, P.: WHAT-IF: An open-source decision support tool for water infrastructure investment planning within the water-energy-food-climate nexus, Hydrol. Earth Syst. Sci., 23(10), 4129–4152, doi:10.5194/hess-23-4129-2019, 2019.](https://doi.org/10.5194/hess-23-4129-2019)  
+[The impact of assuming perfect foresight for investment analysis in water resources systems](https://www.essoar.org/doi/10.1002/essoar.10504115.1)
 
 
 # Study cases
