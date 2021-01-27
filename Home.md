@@ -13,3 +13,4 @@ Study cases
 The model has been applied to various study cases, here you will find some short descriptions and useful links
 * Example case
 * Zambezi River Basin
+* Add Msc/Bsc Thesis cases
