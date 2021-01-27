@@ -5,7 +5,7 @@ the wiki contains information on how to get started with WHAT-IF
 * [[Creating, running and comparing scenarios]] to create and compare scenarios
 * [[Installing extra solvers]] to add solvers
 * [[Using WHATIF_visualize]] to interactively visualize results with powerBI
-* **How_to_Spot_Common_Errors.docx** lists most common programing errors when using/developing the model
+* [[Common_Errors]] lists most common programing errors when using/developing the model
 * **Data_Organization.docx** summarizes the organization of the data for the WHAT-IF model and the HESS publication
 * **WHATIF_py37.yml** is the conda environment with all the useful packages to run WHAT-IF 
 
