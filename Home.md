@@ -1,6 +1,6 @@
 Welcome to the WHAT-IF wiki!  
 the wiki contains information on how to get started with WHAT-IF
-# Step by step guides:
+# Step by step guides
 * [[Installing and running WHAT IF|Installing and running WHAT IF]]  to install and run WHAT-IF
 * [[Creating, running and comparing scenarios]] to create and compare scenarios
 * [[Installing extra solvers]] to add solvers
