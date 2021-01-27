@@ -5,7 +5,7 @@ Cplex is the most powerful linear solver, gains of times against GLPK are from a
 ## Install cplex:
 * A library can be installed directly in python, however it might also require to have the full cplex installed (next steps) for larger problems. You can run in anaconda prompt:  
 `conda install -n YOURPYTHONENVIRONMENT -c ibmdecisionoptimization cplex`  
-* In the WHATIF_main.py or WHATIF_scenario.py, choose the cplex solver:
+* In the WHATIF_main.py or WHATIF_scenario.py, choose the cplex solver:  
 `solver = SolverFactory('cplex')`
 * Cplex is free for academics and can be downloaded here (watch out to not get the free-edition, but the full edition, free for academics):  
 https://www.ibm.com/products/ilog-cplex-optimization-studio 
