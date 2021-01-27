@@ -1,4 +1,4 @@
-# INSTALLING AND RUNNING WHAT-IF
+
 A little guide to install and run WHAT-IF step by step.
 ## 1 Download WHAT-IF
 * Go on https://github.com/RaphaelPB/WHAT-IF 
