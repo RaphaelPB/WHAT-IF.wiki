@@ -18,8 +18,8 @@ In "nscenario" you define the name of your global scenario (Hydropower_base, Hyd
 The "WHATIF_main" is the default scenario if you run WHATIF_main.py – you can modify this within the script by changing 'WHATIF_main' by the name of the scenario you would like to run. (e.g. Hydropower_base, Hydropower_dev)
  
 However, most likely, you want to run those scenarios in batch. 
-For this use the script "WHATIF_scenario.py" it will run all scenarios defined in the "Scenario" sheet (MainFile.xlsx) – you do not need to have WHATIF_main defined. 
-`TIP: define all the scenarios of interest in a separate sheet e.g. Scenarios_save, and then paste only those you want to run in Scenarios). `
+For this use the script "WHATIF_scenario.py" it will run all scenarios defined in the "Scenario" sheet (MainFile.xlsx) – you do not need to have WHATIF_main defined.  
+`TIP: define all the scenarios of interest in a separate sheet e.g. Scenarios_save, and then paste only those you want to run in Scenarios). `  
 In the script, the option PARALLEL_scenario enables you to runs scenarios in parallel (=1), or in series (=0). Parallel computing is only possible if you have several cores – or use a server.  
 By default WHATIF_scenario.py will create in the "Results" folder a folder with .txt and .xlsx files with the individual scenario results, and summary excel file "Scenario_compare.xlsx"
 An additional feature you might want to use, is to assign a "reference" scenario to your different scenarios. This will show the indicators in the summary results as relative to this reference scenario (in addition to absolute values). To do this add a column "sRefScen" (if not existing), and define the reference scenarios. Here for example the reference scenario of Hydropower_dev is Hydropower_base, hence in the "Scenario_compare.xlsx" you will be able to visualize the relative impact of the new hydropower plants you defined previously.
