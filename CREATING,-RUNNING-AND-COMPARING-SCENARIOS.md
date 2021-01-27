@@ -4,11 +4,13 @@ Here is how to create different scenarios, and rapidly compare them:
 # 1 Create scenarios in your data
 We use an example that applies to all data. In "EnergyModule.xlsx", sheet "Hydropower" you see the list of hydropower plants and their parameters.  
 ![create scenario raw data](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_1.png)  
-To define different scenarios of Hydropower plants (e.g. different development plans), insert a column to the left – the name given to this column (nhpscenario here) does not matter as long as it is not an existing one. Then you can name your scenarios, here: "base" and "hpdev". The colors/lines do not matter, what matters is the position of the name.
-
-Then in the "Info" sheet (first sheet of all data .xlsx files), specify that the "Hydropower" sheet has scenarios, by entering a scenario parameter "Scenario" column (here sHydropower). This parameter will then be used to communicate to the model which scenario to use in step 2.
-Several data can have the same scenario parameter (sHydropower here), but then all scenarios need to exist for all these data (base, hpdev here). E.g. if you choose to link Reservoir and Hydropower scenarios, you proceed the same for Reservoirs, also give it the parameter sHydropower, and define a "base" and "hpdev" scenario.
-One exception is the definition of options scenarios. The options are defined in "MainFile.xlsx", sheet "Options". By default "sOptions" is defined as the scenario parameter in the Info sheet – this name is hardcoded and you should not change. For this data only – scenarios are defined by adding columns to the right of the existing one, the name of the scenario is the column header (optionsb here)
+* To define different scenarios of Hydropower plants (e.g. different development plans), insert a column to the left – the name given to this column (nhpscenario here) does not matter as long as it is not an existing one. 
+* Then you can name your scenarios, here: "base" and "hpdev". The colors/lines do not matter, what matters is the position of the name.
+![create scenario insert col](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_2.png)  
+* Then in the "Info" sheet (first sheet of all data .xlsx files), specify that the "Hydropower" sheet has scenarios, by entering a scenario parameter "Scenario" column (here sHydropower). This parameter will then be used to communicate to the model which scenario to use in step 2.
+![create scenario info sheet](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_3.png)  
+* Several data can have the same scenario parameter (sHydropower here), but then all scenarios need to exist for all these data (base, hpdev here). E.g. if you choose to link Reservoir and Hydropower scenarios, you proceed the same for Reservoirs, also give it the parameter sHydropower, and define a "base" and "hpdev" scenario.
+* One exception is the definition of options scenarios. The options are defined in "MainFile.xlsx", sheet "Options". By default "sOptions" is defined as the scenario parameter in the Info sheet – this name is hardcoded and you should not change. For this data only – scenarios are defined by adding columns to the right of the existing one, the name of the scenario is the column header (optionsb here)
 rmq: you need to proceed to step 2 before running the model
 # 2 Run different scenarios
 Now that we defined different scenarios in our data, we want to run those to compare them.
