@@ -36,22 +36,22 @@ This script will produce the following outputs in your result folder:
 Balances used for power BI
 DecisionVariables used for power BI
  
-3 Use power BI
+# 3 Use power BI
 You can use the output from previous steps to create your own template, or you can use the existing one by following these steps:
-3.1 open the WHATIF_visualize.pbix file with power BI (the location of the file does not matter)
-3.2 In Edit Queries – Edit Parameters define the path to results and shapefiles
+* 3.1 open the WHATIF_visualize.pbix file with power BI (the location of the file does not matter)
+* In Edit Queries – Edit Parameters define the path to results and shapefiles
  
  
 FolderPath = FULL PATH (not relative) to your Results folder (e.g. YourWhatifFolder\Results\ Mon28_10_2019_11h32\)
 ShapeFilePath = FULL PATH to your shapefiles (by default in YourWhatifFolder\Data\Shapefiles\)
 For now: you need to end your path by a \ (backslash)
 You NEED to have shapefiles for power BI to load your results– see Appendix A: How to generate a shapefile or a list of X,Y coordinates - or use the default ones form the Zambezi Study case (they will not work – but you will be able to see your non-shapefile dependent results = most of them)
-3.3 WE MADE IT !!! You can now look through your results by using power BI's interactive features
+* WE MADE IT !!! You can now look through your results by using power BI's interactive features
 If you want to load other results (by changing the path as in step 3.2) you might see blank results – this is because power BI has still previous scenarios selected – you just need to reset the scenario slicers.
 You can create your own graphs in addition to power BI template – BE AWARE OF UNITS! -  – BE AWARE OF UNITS! -  – BE AWARE OF UNITS! -  – BE AWARE OF UNITS! -  – BE AWARE OF UNITS! -  – BE AWARE OF UNITS! - - you got it  – BE AWARE OF UNITS! - !!!!!!!!! look at Appendix B: Use yearly/scenario/category average in power BI
 The default WHATIF_visualize template should be unit consistent – however it might be that when you look at multiple scenarios you might sum the values instead of averaging. If units are not stated and you need to assume the standard units of WHAT-IF (M$, Mm³, kt, 1000 ha, GWh, MW, normally per year or per month)
-Appendix
-A How to generate a shapefile or a list of X,Y coordinates
+## Appendix
+### A How to generate a shapefile or a list of X,Y coordinates
 https://docs.microsoft.com/en-us/power-bi/visuals/desktop-shape-map
 http://datanrg.blogspot.com/2018/12/using-wgs-84-shape-maps-in-power-bi.html
 Activate shape map in the options of power BI (tutorial 1)
@@ -60,13 +60,13 @@ Create a copy of your shapefile using system coordinate WGS 84 (ESPG:4326)
 Convert to json file in https://mapshaper.org/ 
 Replace Countries_WGS84.json and Catchments_WGS84.json in Data/Shapefiles by your countries and catchments shapefiles.
 Replace ReservoirsBI.xslx and HydropowersBI.xslx by your list of reservoirs and hydropower plants, X and Y coordinates can be generated with QGIS – make sur projection is WGS 84 (ESPG:4326)
-B Use yearly/scenario/category average in power BI
+### B Use yearly/scenario/category average in power BI
 From the Data containing different scenarios, different spaces and different time steps (or more indices), one thing one has to be careful about is what is the value that will be shown. Sum, average? This can be chosen when dragging the data in a graph. However, one might want to do a mix. A pure sum will sum up all time steps, all scenarios, all spaces. Except if it's a graph with time on the axis, Usually we want to have the time (e.g. yearly) average, in this case you can: 
 -"Create a new quick measure" by right clicking the data 
 -select "Average per Category" in "Calculation"
 -use "Sum of …" in "Base value" 
 -choose the time index in the "Category"
-C Setting a relative path to data
+### C Setting a relative path to data
 When you import data to a power BI doc, the path to the data power BI is an absolute path, hence if you transfer the power BI doc and the data, if the other person/computer tries to refresh the data, it will fail (as it will look for that path).
 The solution is to :
 1 create a parameter that will be the path to the directory containing the data (how to create a parameter: https://powerbi.microsoft.com/en-us/blog/deep-dive-into-query-parameters-and-power-bi-templates/)
