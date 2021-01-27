@@ -1,4 +1,4 @@
-
+`last updated: 27 February 2020 by Raphael (rapp@env.dtu.dk)`  
 A little guide to install and run WHAT-IF step by step.
 ## 1 Download WHAT-IF
 * Go on https://github.com/RaphaelPB/WHAT-IF 
