@@ -1,3 +1,4 @@
+`last updated: 27 February 2020 by Raphael (rapp@env.dtu.dk)`  
 The decision-support tool can be used in single-run mode or in scenario mode:
 
 * **WHATIF_main.py** 
