@@ -7,3 +7,7 @@ the wiki contains information on how to get started with WHAT-IF
 * **How_to_Spot_Common_Errors.docx** lists most common programing errors when using/developing the model
 * **Data_Organization.docx** summarizes the organization of the data for the WHAT-IF model and the HESS publication
 * **WHATIF_py37.yml** is the conda environment with all the useful packages to run WHAT-IF 
+
+Study cases
+* Example case
+* Zambezi River Basin
