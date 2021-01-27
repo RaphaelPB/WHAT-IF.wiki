@@ -2,14 +2,14 @@
 A little guide to install and run WHAT-IF step by step.
 ## 1 Download WHAT-IF
 * Go on https://github.com/RaphaelPB/WHAT-IF 
-
 * Click the up right ”Clone or download” icon and then “Download ZIP”
 * Unzip the downloaded folder where you want it to be
 * It should look something like that inside (may vary according to version)
+![whatif folder](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_folder.png)
  
 ## 2 Download Anaconda
 * Download Anaconda from https://www.anaconda.com/distribution/ it is a great way of managing python packages and versions
-
+![anaconda](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_anaconda.png)  
 * Click on Windows, macOS or Linux according to your system and choose Python 3.7 version
 * On windows, run the exe file downloaded (if it did not start on its own), choose all the default options of the installer (or customize if wanted), it takes 3.1 GB and approximately 10 min.
 * You can open Anaconda 
@@ -33,30 +33,22 @@ it might take 5-10 min to install all necessary libraries
 * This step is not unlikely to FAIL, e.g. :
  
 Please contact us for alternatives (rapp@env.dtu.dk)
-* If it worked, you should be able to see the environment from the anaconda navigator (“Python36” here – "WHATIF_py37" if you used the previous command)
- 
-* You can activate the environment either by clicking on it in the anaconda navigator or running 
-conda activate WHATIF_py37
-in the anaconda prompt, replace Python36 by the name of the environment if different (WHATIF_py37 if you did use the –name command when creating the environment)
-You need to install the environment once, but you might need to activate it each time.
+* If it worked, you should be able to see the environment from the anaconda navigator ("WHATIF_py37" if you used the previous command)
+* You can activate the environment either by clicking on it in the anaconda navigator or running in the anaconda prompt:  
+`conda activate WHATIF_py37`  
+
+`TIP: You need to install the environment once, but you might need to activate it each time.`  
  
 
 ## 4 Run WHAT-IF
 Almost there, last steps:
-* Launch Spyder from anaconda or windows
-from windows: make sure you select spyder with the good environment, here: 
-Spyder (Python36) 
+* Launch Spyder from anaconda or windows  
+![spyder](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_spyder.png)  
+from windows: make sure you select spyder with the good environment
 from anaconda navigator: make sure you activated the good environment (see previous point)
 
-
-
-
-
-
-
-
-* Open WHATIF_main from the WHATIF folder you downloaded 
+* Open WHATIF_main from the WHATIF folder you downloaded  
+![mainpy](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_mainpy.png)  
 * Press the green play button and RUN 
-* The downloaded version comes with the input 
 * The results of the run will appear in a “Result” folder, you can modify the data in the “Data” folder and run your own case.
 
