@@ -1,5 +1,5 @@
 `last updated: 01 September 2020 by Raphael (rapp@env.dtu.dk)`  
-Follow these simple steps to visualize the results from the WHAT-IF model using power BI. This guide assumes you have the WHAT-IF model and know how to run it. If you wish to compare only some key indicators of different scenarios, look at How_to_Compare_Scenarios.docx which is simpler.
+Follow these simple steps to visualize the results from the WHAT-IF model using power BI. This guide assumes you have the WHAT-IF model and know how to run it. If you wish to compare only some key indicators of different scenarios, look at [[Creating, running and comparing scenarios]] which is simpler.
 ![powerbi example](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/using_whatif_visualize_powerbisnapshot.PNG)  
 # 1 Pre-requirements
 * Install power BI desktop  
