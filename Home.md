@@ -1,4 +1,4 @@
-Welcome to the WHAT-IF wiki!
+Welcome to the WHAT-IF wiki!  
 the wiki contains information on how to get started with WHAT-IF
 
 * **How_to_Install_WHATIF.docx** is a step by step guide on how to install and run WHAT-IF
