@@ -13,6 +13,7 @@ We use an example that applies to all data.
 * Then you can name your scenarios, here: "base" and "hpdev".  
 ![create scenario insert col](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_2.png)  
 `TIP: The colors/lines do not matter, what matters is the position of the name`  
+`TIP2: You can also create a scenario that is an update of another scenario by referring to the existing scenario "newscenario*refscenario, here "hpdev*base" then you just need to define the new features or/and the one that changed (entire line must be completed)`  
 
 * Then in the "Info" sheet (first sheet of all data .xlsx files), specify that the "Hydropower" sheet has scenarios, by entering a scenario parameter "Scenario" column (here sHydropower). This parameter will then be used to communicate to the model which scenario to use in step 2.  
 ![create scenario info sheet](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_3.png)  
