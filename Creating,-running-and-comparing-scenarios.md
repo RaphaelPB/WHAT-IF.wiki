@@ -8,7 +8,7 @@ We use an example that applies to all data.
 * In "EnergyModule.xlsx", sheet "Hydropower" you see the list of hydropower plants and their parameters.  
 ![create scenario raw data](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_1.png)  
 
-* To define different scenarios of Hydropower plants (e.g. different development plans), insert a column to the left – the name given to this column (nhpscenario here) does not matter as long as it is not an existing one.
+* To define different scenarios of Hydropower plants (e.g. different development plans), insert a column to the left – the name given to this column (nhpscenario here) does not matter as long as it is not an existing one (preferably just leave blank).
 
 * Then you can name your scenarios, here: "base" and "hpdev".  
 ![create scenario insert col](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/create_scenario_in_data_2.png)  
