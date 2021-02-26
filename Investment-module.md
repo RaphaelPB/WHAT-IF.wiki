@@ -1,4 +1,5 @@
-describe how to represent investments
+Do with - without analysis with scenarios (link to scenarios)
+
 Potential investments should be entered both: here and in the corresponding data sheet (e.g. hydropower in hydropower data, irrigation in agriculture data, etc …)
 In this sheet describe the investment capital costs (iCAPEX), FIX operational costs (iFixOPEX) - other costs are in the specific data sheets, construction time (iConstTime)
 lifetime (iLifeTime), capacity (iInvCap) in the unit of the corresponding capacity
