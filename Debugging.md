@@ -3,6 +3,7 @@ Common errors and how to solve them !
 One problem you might want to check, is the use of decimal and separator, the basic code normally detects which one you use (bin/data_collection.py), but it has been found to cause troubles on servers, so you might want to set it manually (first lines of data_collection.py) by changing `CSVDECIMAL=` and `CSVSEPARATOR=`
 
 This list of error is a list of error that has been commonly encountered while developing and using the model, it is purely indicative. This list is more targeted to a model developer than to a model user, but it might help a model user to.
+
 *__main__:295: UnicodeWarning: Unicode equal comparison failed to convert both arguments to Unicode - interpreting them as being unequal
 => will produce this WARNING if catchments have numbers as ID. (when comparing to the 'outlet' catchment) IT should not affect the process (no need to correct) ! (to remove you can rename you outlet catchment to 999 or whatever and also change that in result_analysis)
 *KeyError: "Error accessing indexed component: Index '(1, 1L)' is not valid for array component 'wPrecipitation'"'
