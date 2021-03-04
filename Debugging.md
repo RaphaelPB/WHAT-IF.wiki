@@ -1,6 +1,6 @@
 # Common errors and how to solve them !
 
-One problem you might want to check, is the use of decimal and separator, the basic code normally detects which one you use (bin/data_collection.py), but it has been found to cause troubles on servers, so you might want to set it manually (first lines of data_collection.py) by changing `CSVDECIMAL=` and `CSVSEPARATOR=`
+One problem you might want to check, is the use of decimal and separator for collecting the data from excel/csv, the basic code normally detects which one you use (bin/data_collection.py), but it has been found to not always work on servers, so you might want to set it manually (first lines of data_collection.py) by changing `CSVDECIMAL=` and `CSVSEPARATOR=`
 
 This list of error is a list of error that has been commonly encountered while developing and using the model, it is purely indicative. This list is more targeted to a model developer than to a model user, but it might help a model user to.
 
