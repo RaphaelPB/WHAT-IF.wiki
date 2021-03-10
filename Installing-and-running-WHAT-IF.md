@@ -19,12 +19,13 @@ This option is in theory less reliable as if some packages were updated they mig
 * Look for anaconda prompt (command line version of anaconda)
 * Run  
 `conda config --add channels conda-forge`  
-`conda create -n WHATIF_py37 python=3.7.3`  
-`conda install -n WHATIF_py37 openpyxl xlsxwriter xlrd pyomo=5.6.2 pandas numpy multiprocess`  
+`conda create -n WHATIF_py37 python=3.8.8`  
+`conda install -n WHATIF_py37 openpyxl xlsxwriter pyomo=5.7.3 pandas=1.2.3 numpy multiprocess`  
 `conda install -n WHATIF_py37 glpk ipopt`  
+You might also be able to use more updated versions of theses libraries
 
 ### Option 2 – unpacking the environment provided
-This option is in theory more reliable as you unpack an environment that has been proving to work for WHAT-IF In practice option 1should be preferred !
+This option is in theory more reliable as you unpack an environment that has been proving to work for WHAT-IF In practice option 1 should be preferred !
 * Look for anaconda prompt (command line version of anaconda)
 * Run the command:  
 `conda env create --name WHATIF_py37 –f PATH\WHATIF_py37.yml`  
