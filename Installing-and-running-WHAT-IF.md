@@ -4,7 +4,7 @@ A little guide to install and run WHAT-IF step by step.
 * Go on https://github.com/RaphaelPB/WHAT-IF 
 * Click the up right ”Clone or download” icon and then “Download ZIP”
 * Unzip the downloaded folder where you want it to be
-* It should look something like that inside (may vary according to version)
+* It should look something like that inside (may vary according to version, see [[Code structure]])
 ![whatif folder](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_folder.png)
  
 ## 2 Download Anaconda
