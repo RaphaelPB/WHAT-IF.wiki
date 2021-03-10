@@ -52,4 +52,5 @@ from anaconda navigator: make sure you activated the good environment (see previ
 ![mainpy](https://github.com/RaphaelPB/WHAT-IF/blob/master/Documents/images/installing_whatif_mainpy.png)  
 * Press the green play button and RUN 
 * The results of the run will appear in a “Result” folder, you can modify the data in the “Data” folder and run your own case.
+* Now you might want to look at [[Configure options]], [[Creating, running and comparing scenarios]]
 
