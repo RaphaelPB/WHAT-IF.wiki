@@ -21,7 +21,7 @@ There seems to be a little bug with cplex, it will always use as many cpu as phy
 
 # IPOPT
 Ipopt is the best open-source non-linear solver available with pyomo. You need to find an ipopt python package and install it, sometimes you also need to specify the path to the "executable" (which is ipopt.exe in windows, but no .exe in linux)  
-If you use ipopt on windows, make sure you have version 3.11.1 installed, the latest versions are not compatible with pyomo on windows (as in April 2021). 
+If you use ipopt on windows, make sure you have version 3.11.1 installed, the latest versions are not compatible with pyomo on windows (as in April 2021).  
 `solver = SolverFactory('ipopt')`  
 or  
 `solver = SolverFactory ('ipopt',executable="~/miniconda3/pkgs/ipopt_bin-3.7.1-10/bin/ipopt")`
