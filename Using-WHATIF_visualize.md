@@ -57,7 +57,7 @@ http://datanrg.blogspot.com/2018/12/using-wgs-84-shape-maps-in-power-bi.html
 Activate shape map in the options of power BI (tutorial 1)
 In QGIS:
 Create a copy of your shapefile using system coordinate WGS 84 (ESPG:4326) 
-Convert to json file in https://mapshaper.org/ 
+Convert to (Topo)json file in https://mapshaper.org/ 
 Replace Countries_WGS84.json and Catchments_WGS84.json in Data/Shapefiles by your countries and catchments shapefiles.
 Replace ReservoirsBI.xslx and HydropowersBI.xslx by your list of reservoirs and hydropower plants, X and Y coordinates can be generated with QGIS – make sur projection is WGS 84 (ESPG:4326)
 ### B Use yearly/scenario/category average in power BI
