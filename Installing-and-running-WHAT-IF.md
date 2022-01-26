@@ -20,7 +20,7 @@ This option is in theory less reliable as if some packages were updated they mig
 * Run  
 `conda config --add channels conda-forge`  
 `conda create -n WHATIF_py37 python=3.8.8`  
-`conda install -n WHATIF_py37 openpyxl xlsxwriter pyomo=5.7.3 pandas=1.2.3 numpy multiprocess`  
+`conda install -n WHATIF_py37 openpyxl xlsxwriter pyomo=6.1.2 pandas=1.3.3 numpy multiprocess`  
 `conda install -n WHATIF_py37 glpk ipopt=3.11.1`  
 You might also be able to use more updated versions of these libraries
 If you use windows, specify ipopt=3.11.1, as in later versions no executable is created which is required by windows. For linux, it is recommended to install the latest ipopt version.
