@@ -30,6 +30,7 @@ Water use by sector		https://hess.copernicus.org/articles/22/2117/2018/hess-22-2
 
 Waste water https://doi.pangaea.de/10.1594/PANGAEA.918731
 
+
 Energy system		
 
 Energy data		https://energydata.info/
@@ -42,7 +43,8 @@ Transmission grids		https://datacatalog.worldbank.org/dataset/derived-map-global
 
 Global power plants database		https://datasets.wri.org/dataset/globalpowerplantdatabase
 
-		
+	
+	
 Agriculture system	
 	
 Land cover		http://due.esrin.esa.int/page_globcover.php
@@ -73,6 +75,7 @@ world bank data : https://data.worldbank.org/
 roads: https://datacatalog.worldbank.org/dataset/grip-global-roads-inventory-project-2018
 
 Global carbon fluxes from crop and livestock: https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=1279
+
 
 SDG /wash
 https://washdata.org/data/household#!/
