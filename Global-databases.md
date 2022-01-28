@@ -32,6 +32,8 @@ Waste water https://doi.pangaea.de/10.1594/PANGAEA.918731
 Energy system		
 Energy data		https://energydata.info/
 
+Energy market info https://climatecompatiblegrowth.com/starter-kits/ 
+
 Solar potential		https://solargis.com/maps-and-gis-data/download
 
 Transmission grids		https://datacatalog.worldbank.org/dataset/derived-map-global-electricity-transmission-and-distribution-lines
