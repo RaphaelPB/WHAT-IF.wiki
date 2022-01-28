@@ -50,6 +50,8 @@ FAO stats		http://www.fao.org/faostat/en/#data/QC
 
 SPAM		https://www.mapspam.info/data/
 
+Agro-Ecological Zones (AEZ)  https://gaez.fao.org/
+
 Socio-economic		
 Population		https://landscan.ornl.gov/ 
 
