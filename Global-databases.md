@@ -1,6 +1,7 @@
 Data	description
 resolution	link
-Water system		
+Water system	
+	
 Global dam database		https://sedac.ciesin.columbia.edu/data/set/grand-v1-dams-rev01
 
 Groundwater		https://www.whymap.org/whymap/EN/Maps_Data/Gwr/gwr_node_en.html
@@ -30,6 +31,7 @@ Water use by sector		https://hess.copernicus.org/articles/22/2117/2018/hess-22-2
 Waste water https://doi.pangaea.de/10.1594/PANGAEA.918731
 
 Energy system		
+
 Energy data		https://energydata.info/
 
 Energy market info https://climatecompatiblegrowth.com/starter-kits/ 
@@ -41,7 +43,8 @@ Transmission grids		https://datacatalog.worldbank.org/dataset/derived-map-global
 Global power plants database		https://datasets.wri.org/dataset/globalpowerplantdatabase
 
 		
-Agriculture system		
+Agriculture system	
+	
 Land cover		http://due.esrin.esa.int/page_globcover.php
 
 Crop calendar		http://www.fao.org/aquastat/en/databases/crop-calendar/
@@ -63,19 +66,22 @@ Trade		https://comtrade.un.org/labs/
 
 SDG indicators		
 
-Link to SAPM to WHAT-IF data script
-world bank data : 
-https://data.worldbank.org/
-roads: 
-https://datacatalog.worldbank.org/dataset/grip-global-roads-inventory-project-2018
-Global carbon fluxes from crop and livestock:
-https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=1279
+Link to SAPM to WHAT-IF data script: https://github.com/RaphaelPB/SPAM_data_reader 
+
+world bank data : https://data.worldbank.org/
+
+roads: https://datacatalog.worldbank.org/dataset/grip-global-roads-inventory-project-2018
+
+Global carbon fluxes from crop and livestock: https://daac.ornl.gov/cgi-bin/dsviewer.pl?ds_id=1279
+
 SDG /wash
 https://washdata.org/data/household#!/
 http://iwrmdataportal.unepdhi.org/global651data
 https://www.sdg6monitoring.org
+
 ISMIP data portal:
 https://data.isimip.org/search/
 https://esg.pik-potsdam.de/search/isimip/
+
 NASA portal
 https://sedac.ciesin.columbia.edu/data/set/food-food-insecurity-hotspots 
