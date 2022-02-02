@@ -54,6 +54,8 @@ FAO stats		http://www.fao.org/faostat/en/#data/QC
 
 SPAM		https://www.mapspam.info/data/
 
+Link to SAPM to WHAT-IF data script: https://github.com/RaphaelPB/SPAM_data_reader 
+
 Agro-Ecological Zones (AEZ)  https://gaez.fao.org/
 
 Socio-economic		
@@ -68,7 +70,6 @@ Trade		https://comtrade.un.org/labs/
 
 # **SDG indicators**
 
-Link to SAPM to WHAT-IF data script: https://github.com/RaphaelPB/SPAM_data_reader 
 
 world bank data : https://data.worldbank.org/
 
