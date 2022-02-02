@@ -25,6 +25,8 @@ Setting up WHAT-IF on a (linux) server
 
 >scp Data//WaterModule.xlsx rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Data
 
+>scp Data//EnergyModule.xlsx rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Data
+
 ### combined:
 >scp WHATIFmit.sh WHATIF_scenario.py WHATIF_main.py rapy@svante-login.mit.edu://home//rapy//WHAT_IF
 
@@ -46,17 +48,22 @@ https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html
 
 # Install the WHAT-IF environment:
 >conda config --add channels conda-forge
+
 >conda create -n WHATIF_py37 python=3.7.3
+
 >conda install -n WHATIF_py37 openpyxl xlsxwriter xlrd pyomo pandas numpy multiprocess ipopt scipy
+
 >conda install -n WHATIF_py37 -c ibmdecisionoptimization docplex
 
 # Submit jobs (svante MIT server):
 >sbatch WHATIFmit.sh
+
 >squeue
+
 >sinfo
 
 # Submit jobs (DTU hpc server):
 bsub<whatif.sh
+
 bstat 
 
-scp Data//EnergyModule.xlsx rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Data
