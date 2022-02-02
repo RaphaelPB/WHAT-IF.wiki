@@ -1,5 +1,5 @@
 
-**Water system**
+# **Water system**
 	
 Global dam database		https://sedac.ciesin.columbia.edu/data/set/grand-v1-dams-rev01
 
@@ -30,7 +30,7 @@ Water use by sector		https://hess.copernicus.org/articles/22/2117/2018/hess-22-2
 Waste water https://doi.pangaea.de/10.1594/PANGAEA.918731
 
 
-**Energy system**
+# **Energy system**
 
 Energy data		https://energydata.info/
 
@@ -44,7 +44,7 @@ Global power plants database		https://datasets.wri.org/dataset/globalpowerplantd
 
 	
 	
-**Agriculture system**
+# **Agriculture system**
 	
 Land cover		http://due.esrin.esa.int/page_globcover.php
 
@@ -66,7 +66,7 @@ SSP's		https://tntcat.IIasa.ac.at/SspDb
 Trade		https://comtrade.un.org/labs/
 
 
-**SDG indicators**
+# **SDG indicators**
 
 Link to SAPM to WHAT-IF data script: https://github.com/RaphaelPB/SPAM_data_reader 
 
