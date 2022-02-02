@@ -17,15 +17,22 @@ Setting up WHAT-IF on a (linux) server
 
 ### all files
 >scp -r bin rapy@svante-login.mit.edu://home//rapy//WHAT_IF
+
 >scp -r Data rapy@svante-login.mit.edu://home//rapy//WHAT_IF
+
 ### specific files
 >scp Data//MainFile.xlsx rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Data
+
 >scp Data//WaterModule.xlsx rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Data
+
 ### combined:
 >scp WHATIFmit.sh WHATIF_scenario.py WHATIF_main.py rapy@svante-login.mit.edu://home//rapy//WHAT_IF
+
 ### from server to computer
 >scp -r rapp@login3.hpc.dtu.dk://zhome//8a//f//104114//CoinIpopt//ThirdParty//HSL//coinhsl  solver_libraries
+
 >scp -r rapy@svante-login.mit.edu://home//rapy//WHAT_IF//Results//modelopt_renew_17Aug Results
+
 >scp -r rapy@svante-login.mit.edu://home//rapy//WHAT_IF//bin//hydroeconomic_optimization.py bin
 
 
