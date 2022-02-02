@@ -1,7 +1,10 @@
 Setting up WHAT-IF on a (linux) server
+
 Connect to server
+
 #open command prompt on windows
 ssh rapy@svante-login.mit.edu
+
 #move to home directory
 cd /home/rapy
 
