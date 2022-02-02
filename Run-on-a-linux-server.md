@@ -1,4 +1,5 @@
-Setting up WHAT-IF on a (linux) server
+Setting up WHAT-IF on a (linux) server 
+MIT and DTU server addresses are given as examples, as well as file directories, you need to replace these by your own
 
 # Connect to server
 
