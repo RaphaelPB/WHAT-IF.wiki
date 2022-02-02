@@ -14,7 +14,7 @@ Setting up WHAT-IF on a (linux) server
 
 #On the local window - go to the local what_if directory
 >cd C://Users//rapy//OneDrive - COWI//WHATIF
-## transfer a file
+
 ### all files
 >scp -r bin rapy@svante-login.mit.edu://home//rapy//WHAT_IF
 >scp -r Data rapy@svante-login.mit.edu://home//rapy//WHAT_IF
@@ -31,10 +31,10 @@ Setting up WHAT-IF on a (linux) server
 
 # Install miniconda:
 https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html
-## Download
-## transfer to server:
+1. Download
+2. transfer to server:
 >scp Miniconda3-latest-Linux-x86_64.sh rapy@svante-login.mit.edu://home//rapy 
-## install:
+3. install:
 >bash Miniconda3-latest-Linux-x86_64.sh
 
 # Install the WHAT-IF environment:
