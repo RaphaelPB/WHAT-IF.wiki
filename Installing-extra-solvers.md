@@ -53,8 +53,8 @@ https://www.gams.com/latest/docs/S_IPOPT.html
 https://www.pserc.cornell.edu/matpower/docs/ref/matpower5.0/ipopt_options.html  
 https://list.coin-or.org/pipermail/ipopt/2012-February/002766.html   
 
-`if solver.name == 'ipopt':`
-    `#solver.options['linear_solver']='mumps'`
+`if solver.name == 'ipopt':
+    #solver.options['linear_solver']='mumps'`
     `#solver.options['tol']=1e-02`
     `#solver.options['dual_inf_tol']=10`
     `#solver.options['bound_relax_factor']=0`
