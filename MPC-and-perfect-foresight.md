@@ -1,6 +1,6 @@
 While the assumption of perfect foresight is common to many long-term planning models, and recognized as a limitation, few studies have analyzed its effect. 
 
-[This paper](https://www.essoar.org/doi/10.1002/essoar.10504115.1) describes how a Model Predictive Control (MPC) framework is integrated to WHAT-IF to over-come this assumption by iteratively running the perfect foresight model with forecasts. 
+[This paper](https://doi.org/10.3389/frwa.2021.778003) describes how a Model Predictive Control (MPC) framework is integrated to WHAT-IF to over-come this assumption by iteratively running the perfect foresight model with forecasts. 
 
 Model predictive control simulates how infrastructure can be operated in practice by repetitively answering the question "What are the decisions to take now considering the information we have about the current system state and the prediction of the future?" 
 
