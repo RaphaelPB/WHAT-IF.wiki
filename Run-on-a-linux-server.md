@@ -14,7 +14,7 @@ MIT and DTU server addresses are given as examples, as well as file directories,
 # Transfer files using scp:
 
 #On the local window - go to the local what_if directory
->cd C://Users//rapy//OneDrive - COWI//WHATIF
+>cd C://Users//rapy//OneDrive - COWI//WHAT_IF
 
 ### all files
 >scp -r bin rapy@svante-login.mit.edu://home//rapy//WHAT_IF
