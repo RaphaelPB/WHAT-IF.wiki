@@ -29,6 +29,8 @@ Water use by sector		https://hess.copernicus.org/articles/22/2117/2018/hess-22-2
 
 Waste water https://doi.pangaea.de/10.1594/PANGAEA.918731
 
+Global Water quality data https://gemstat.org/data/data-portal/ 
+
 
 # **Energy system**
 
