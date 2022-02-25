@@ -46,7 +46,7 @@ Global power plants database		https://datasets.wri.org/dataset/globalpowerplantd
 	
 # **Agriculture system**
 	
-Land cover		http://due.esrin.esa.int/page_globcover.php
+Land cover		https://land.copernicus.eu/global/products/lc
 
 Crop calendar		http://www.fao.org/aquastat/en/databases/crop-calendar/
 
