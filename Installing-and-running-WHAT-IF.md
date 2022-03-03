@@ -19,9 +19,9 @@ This option is in theory less reliable as if some packages were updated they mig
 * Look for anaconda prompt (command line version of anaconda)
 * Run  
 `conda config --add channels conda-forge`  
-`conda create -n WHATIF_py37 python=3.8.8`  
-`conda install -n WHATIF_py37 openpyxl xlsxwriter pyomo=6.1.2 pandas=1.3.3 numpy multiprocess`  
-`conda install -n WHATIF_py37 glpk ipopt=3.11.1`  
+`conda create -n WHATIF_py38 python=3.8.8`  
+`conda install -n WHATIF_py38 openpyxl xlsxwriter pyomo=6.1.2 pandas=1.3.3 numpy multiprocess`  
+`conda install -n WHATIF_py38 glpk ipopt=3.11.1`  
 You might also be able to use more updated versions of these libraries
 If you use windows, specify ipopt=3.11.1, as in later versions no executable is created which is required by windows. For linux, it is recommended to install the latest ipopt version.
 
@@ -29,15 +29,15 @@ If you use windows, specify ipopt=3.11.1, as in later versions no executable is 
 This option is in theory more reliable as you unpack an environment that has been proving to work for WHAT-IF In practice option 1 should be preferred !
 * Look for anaconda prompt (command line version of anaconda)
 * Run the command:  
-`conda env create --name WHATIF_py37 –f PATH\WHATIF_py37.yml`  
+`conda env create --name WHATIF_py38 –f PATH\WHATIF_py38.yml`  
 in the example PATH = N:\WHAT-IF-master
 it might take 5-10 min to install all necessary libraries
 * This step is not unlikely to FAIL, e.g. :
  
 Please contact us for alternatives (rapp@env.dtu.dk)
-* If it worked, you should be able to see the environment from the anaconda navigator ("WHATIF_py37" if you used the previous command)
+* If it worked, you should be able to see the environment from the anaconda navigator ("WHATIF_py38" if you used the previous command)
 * You can activate the environment either by clicking on it in the anaconda navigator or running in the anaconda prompt:  
-`conda activate WHATIF_py37`  
+`conda activate WHATIF_py38`  
 
 `TIP: You need to install the environment once, but you might need to activate it each time.`  
  
