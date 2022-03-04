@@ -71,6 +71,8 @@ bstat
 # On a windows server
 On a windows server it seems pandas has troubles importing numpy, if installed through conda/mininconda, you can do the following, after activating the conda environment, (dark magic) 
 >pip install numpy
+
 >pip uninstall numpy
+
 >pip install numpy
 
